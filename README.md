@@ -18,10 +18,22 @@ PyQt5 da yozilgan, Ubuntu/Linux ish stoli uchun yengil, to‘liq shaffof va ishi
 ### O‘rnatish va ishga tushirish
 ```bash
 sudo apt update && sudo apt install -y python3-pyqt5
-git clone [https://github.com/acrenomius/linux-garland.git](https://github.com/acrenomius/linux-garland.git)
-cd linux-garland
+git clone https://github.com/Acrenomius/New-year-linux-.git
+cd New-year-linux-
 python3 girlyanda_pro.py
+```
 
+### Boshqaruv
+Yuqori paneldagi **System Tray ikonkasini** bosib:
+- **Yashirish / Ko‘rsatish**
+- **To‘xtatish / Davom ettirish**
+- **Chiqish**
+amallarini bajarishingiz mumkin.
+
+### Litsenziya
+MIT litsenziyasi ostida tarqatiladi. Batafsil ma’lumot uchun `LICENSE` fayliga qarang.
+
+---
 
 ## 🇬🇧 English
 
@@ -37,6 +49,16 @@ Lightweight, transparent, click-through desktop Christmas lights for Ubuntu/Linu
 ### Installation & Usage
 ```bash
 sudo apt update && sudo apt install -y python3-pyqt5
-git clone [https://github.com/acrenomius/linux-garland.git](https://github.com/acrenomius/linux-garland.git)
-cd linux-garland
+git clone https://github.com/Acrenomius/New-year-linux-.git
+cd New-year-linux-
 python3 girlyanda_pro.py
+```
+
+### Controls
+Use the **system tray icon** in the top panel to:
+- **Hide / Show** the garland
+- **Pause / Resume** animation
+- **Quit** the application
+
+### License
+Distributed under the MIT License. See `LICENSE` for more information.
