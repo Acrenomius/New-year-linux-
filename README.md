@@ -23,6 +23,9 @@ cd New-year-linux-
 python3 girlyanda_pro.py
 ```
 
+# Terminalni yopganda ham orqa fonda ishlab turishi uchun:
+nohup python3 girlyanda_pro.py >/dev/null 2>&1 &
+
 ### Boshqaruv
 Yuqori paneldagi **System Tray ikonkasini** bosib:
 - **Yashirish / Ko‘rsatish**
@@ -53,6 +56,10 @@ git clone https://github.com/Acrenomius/New-year-linux-.git
 cd New-year-linux-
 python3 girlyanda_pro.py
 ```
+
+# Run in the background (keeps running after closing the terminal):
+nohup python3 girlyanda_pro.py >/dev/null 2>&1 &
+
 
 ### Controls
 Use the **system tray icon** in the top panel to:
